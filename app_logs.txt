@@ -1,0 +1,42 @@
+[2025-10-15 01:29:39] [System_Admin @ ::1] [COMPLETE.PHP] [COMPLETE]: تم إنجاز المهمة ID:32 - العنوان: awd
+[2025-10-19 04:08:45] [System_Admin @ ::1] [COMPLETE.PHP] [UNCOMPLETE]: تم استعادة المهمة ID:32 - العنوان: awd
+[2025-10-19 04:08:48] [System_Admin @ ::1] [COMPLETE.PHP] [COMPLETE]: تم إنجاز المهمة ID:23 - العنوان: إنشاء مواقع
+[2025-10-19 04:08:51] [System_Admin @ ::1] [COMPLETE.PHP] [UNCOMPLETE]: تم استعادة المهمة ID:23 - العنوان: إنشاء مواقع
+[2025-10-19 04:09:00] [System_Admin @ ::1] [COMPLETE.PHP] [COMPLETE]: تم إنجاز المهمة ID:23 - العنوان: إنشاء مواقع
+[2025-10-19 04:15:11] [System_Admin @ ::1] [EDIT.PHP] [EDIT]: تم تعديل السجل ID:32 - العنوان: awd | التغييرات المفصلة: [Is_important] القديمة: 'مهم' -> الجديدة: 'عادي'; [القيمة الرقمية] القديمة: '0.00' -> الجديدة: '0'
+[2025-10-19 04:17:17] [System_Admin @ ::1] [EDIT.PHP] [EDIT]: تم تعديل السجل ID:32 - العنوان: awd | التغييرات المفصلة: [Is_important] القديمة: 'عادي' -> الجديدة: 'مهم'; [القيمة الرقمية] القديمة: '0.00' -> الجديدة: '0'
+[2025-10-19 04:20:02] [System_Admin @ ::1] [COMPLETE.PHP] [COMPLETE]: تم إنجاز المهمة ID:32 - العنوان: awd
+[2025-10-19 04:20:07] [System_Admin @ ::1] [COMPLETE.PHP] [UNCOMPLETE]: تم استعادة المهمة ID:32 - العنوان: awd
+[2025-10-19 04:22:49] [System_Admin @ ::1] [SHARE.PHP] [SHARE_CREATE]: تم إنشاء رابط مشاركة جديد للسجل ID:32 بصلاحية: read_only
+[2025-10-19 04:22:52] [System_Admin @ ::1] [VIEW_SHARED.PHP] [ACCESS]: تم الوصول إلى السجل ID:32 عبر رابط مؤقت. الصلاحية: read_only
+[2025-10-19 04:23:01] [System_Admin @ ::1] [VIEW_SHARED.PHP] [ACCESS]: تم الوصول إلى السجل ID:32 عبر رابط مؤقت. الصلاحية: read_only
+[2025-10-19 04:23:11] [System_Admin @ ::1] [SHARE.PHP] [SHARE_CREATE]: تم إنشاء رابط مشاركة جديد للسجل ID:32 بصلاحية: edit
+[2025-10-19 04:23:12] [System_Admin @ ::1] [VIEW_SHARED.PHP] [ACCESS]: تم الوصول إلى السجل ID:32 عبر رابط مؤقت. الصلاحية: edit
+[2025-10-19 04:23:38] [System_Admin @ ::1] [VIEW_SHARED.PHP] [ACCESS]: تم الوصول إلى السجل ID:32 عبر رابط مؤقت. الصلاحية: edit
+[2025-10-19 04:23:38] [System_Admin @ ::1] [VIEW_SHARED.PHP] [SHARED_EDIT]: تم تعديل السجل ID:32 بعنوان: awd | التغييرات المفصلة: [العنوان] القديمة: 'awd' -> الجديدة: 'awd'; [الوصف] القديمة: 'awd' -> الجديدة: 'Hello Ali Alhameli'
+[2025-10-19 04:33:45] [System_Admin @ ::1] [COMPLETE.PHP] [COMPLETE]: تم إنجاز المهمة ID:32 - العنوان: awd
+[2025-10-19 04:33:50] [System_Admin @ ::1] [COMPLETE.PHP] [UNCOMPLETE]: تم استعادة المهمة ID:32 - العنوان: awd
+[2025-10-19 04:34:52] [System_Admin @ ::1] [COMPLETE.PHP] [COMPLETE]: تم إنجاز المهمة ID:32 - العنوان: awd
+[2025-10-19 04:40:14] [System_Admin @ ::1] [INDEX.PHP] [CREATE]: تم إنشاء سجل جديد بالعنوان: Ali Data&Information
+[2025-10-19 04:44:10] [System_Admin @ ::1] [VIEW_SHARED.PHP] [ACCESS]: تم الوصول إلى السجل ID:32 عبر رابط مؤقت. الصلاحية: edit
+[2025-10-19 04:44:18] [System_Admin @ ::1] [SHARE.PHP] [SHARE_CREATE]: تم إنشاء رابط مشاركة جديد للسجل ID:33 بصلاحية: read_only
+[2025-10-19 04:45:05] [System_Admin @ ::1] [VIEW_SHARED.PHP] [ACCESS]: تم الوصول إلى السجل ID:33 عبر رابط مؤقت. الصلاحية: read_only
+[2025-10-19 04:46:56] [System_Admin @ ::1] [EDIT.PHP] [EDIT]: تم تعديل السجل ID:33 - العنوان: Ali Data&Information | التغييرات المفصلة: [الوصف] القديمة: 'اخر تحديث للموقع :
+التاريخ : 19/10/2025 يوم الاحد الساعة 06:35 الصبح
+التحديث :
+تعديل الـ Ui/UX لكامل الموقع
+مع ملف الـ Google Gemini
+وملف الموقع : AliData.rar
+File Password : AliAlhameliV1.0' -> الجديدة: 'اخر تحديث للموقع :\r\nالتاريخ : 19/10/2025 يوم الاحد الساعة 06:35 الصبح\r\nالتحديث :\r\nتعديل الـ Ui/UX لكامل الموقع\r\nمع ملف الـ Google Gemini\r\nوملف الموقع : AliData.rar يشمل ملف الـ ali_data_db ملف sql\r\nFile Password : AliAlhameliV1.0'; [التصنيف] القديمة: 'Last Version' -> الجديدة: 'Version V1.0'; [القيمة الرقمية] القديمة: '0.00' -> الجديدة: '0'
+[2025-10-19 04:47:18] [System_Admin @ ::1] [EDIT.PHP] [EDIT]: تم تعديل السجل ID:33 - العنوان: Ali Data&Information | التغييرات المفصلة: [القيمة الرقمية] القديمة: '0.00' -> الجديدة: '0'
+[2025-10-19 04:47:26] [System_Admin @ ::1] [EDIT.PHP] [EDIT]: تم تعديل السجل ID:33 - العنوان: Ali Data&Information | التغييرات المفصلة: [القيمة الرقمية] القديمة: '0.00' -> الجديدة: '0'
+[2025-10-19 04:48:21] [System_Admin @ ::1] [INDEX.PHP] [CREATE]: تم إنشاء سجل جديد بالعنوان: Ali Data&Information
+[2025-10-19 04:49:05] [System_Admin @ ::1] [INDEX.PHP] [DELETE]: حذف السجل ID: 33 بعنوان: Ali Data&amp;Information
+[2025-10-19 04:50:14] [System_Admin @ ::1] [SHARE.PHP] [SHARE_DELETE]: تم إلغاء رابط المشاركة ID: 5 للسجل ID: 32 والصلاحية: edit
+[2025-10-19 04:50:15] [System_Admin @ ::1] [SHARE.PHP] [SHARE_DELETE]: تم إلغاء رابط المشاركة ID: 4 للسجل ID: 32 والصلاحية: read_only
+[2025-10-19 04:50:21] [System_Admin @ ::1] [SHARE.PHP] [SHARE_CREATE]: تم إنشاء رابط مشاركة جديد للسجل ID:34 بصلاحية: read_only
+[2025-10-19 04:50:24] [System_Admin @ ::1] [VIEW_SHARED.PHP] [ACCESS]: تم الوصول إلى السجل ID:34 عبر رابط مؤقت. الصلاحية: read_only
+[2025-10-19 04:56:58] [System_Admin @ ::1] [INDEX.PHP] [CREATE]: تم إنشاء سجل جديد بالعنوان: تحديث
+[2025-10-19 04:57:12] [System_Admin @ ::1] [EDIT.PHP] [EDIT]: تم تعديل السجل ID:35 - العنوان: تحديث | التغييرات المفصلة: [القيمة الرقمية] القديمة: '0.00' -> الجديدة: '0'
+[2025-10-19 04:57:36] [System_Admin @ ::1] [EDIT.PHP] [EDIT]: تم تعديل السجل ID:35 - العنوان: تحديث | التغييرات المفصلة: [الوصف] القديمة: 'اضافة ميزة المذكرات (Notes) في هذي الصفحة index.php' -> الجديدة: 'اضافة ميزة المذكرات (Notes) في هذي الصفحة index.php شكله يكون مثل البطاقات'; [القيمة الرقمية] القديمة: '0.00' -> الجديدة: '0'
+[2025-10-19 04:58:19] [System_Admin @ ::1] [EDIT.PHP] [EDIT]: تم تعديل السجل ID:35 - العنوان: تحديث | التغييرات المفصلة: [التكرار] القديمة: 'Daily' -> الجديدة: 'Weekly'; [القيمة الرقمية] القديمة: '0.00' -> الجديدة: '0'; [تاريخ الاستحقاق] القديمة: '2025-10-22' -> الجديدة: '2025-10-25'
